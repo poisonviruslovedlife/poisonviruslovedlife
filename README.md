@@ -7,7 +7,7 @@ src="https://github.com/poisonviruslovedlife/aeriwife/blob/7b75de5153399096bbe63
 <img width="731" height="583" alt="image" 
 src="https://github.com/poisonviruslovedlife/aeriwife/blob/2a7ef15fe34bfb348a12f844780916c225b62414/a3404adc-b1ea-4cf9-80e0-e636a68c893e.jpeg" />
 
-
+<br> Afk on safe / Safe vn
 <!--
 **poisonviruslovedlife/poisonviruslovedlife** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
