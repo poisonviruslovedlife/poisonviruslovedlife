@@ -1,8 +1,10 @@
 <img width="731" height="583" alt="image" 
 src="https://github.com/poisonviruslovedlife/aeriwife/blob/7b75de5153399096bbe630d38ccfced604db6041/9cb973d2-90bf-4999-9204-4a0ca525bf16.jpeg" />
 
+　　　　　　　　　　　　　[zyo](https://itooshii.lol/lwpnhii) - [ata](https://ov3rssewc09.atabook.org/)
 
-## Xiao miemiee📍
+
+## 📍
 
 <img width="731" height="583" alt="image" 
 src="https://github.com/poisonviruslovedlife/aeriwife/blob/2a7ef15fe34bfb348a12f844780916c225b62414/a3404adc-b1ea-4cf9-80e0-e636a68c893e.jpeg" />
