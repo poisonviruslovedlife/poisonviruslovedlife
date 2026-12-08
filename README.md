@@ -1,5 +1,5 @@
 <img width="731" height="583" alt="image" 
-src="https://github.com/poisonviruslovedlife/aeriwife/blob/7b75de5153399096bbe630d38ccfced604db6041/9cb973d2-90bf-4999-9204-4a0ca525bf16.jpeg" />
+src="https://github.com/poisonviruslovedlife/aeriwife/blob/7b75de5153399096bbe630d38ccfced604db6041/elliot%20_3.jpeg" />
 
 　　　　　　　　　　　　　　　　　　　　　[zyo](https://itooshii.lol/lwpnhii) , [ata](https://ov3rssewc09.atabook.org/)
 
