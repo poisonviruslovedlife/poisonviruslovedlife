@@ -12,7 +12,7 @@ src="https://github.com/poisonviruslovedlife/aeriwife/blob/7b75de5153399096bbe63
                      
                      
                      
-　　　　　　　　　　　　　　　　　　　　　[ata🐇](https://ov3rssewc09.atabook.org/)
+　　　　　　　　　　　　　　　　　　　　　　[ata🐇](https://ov3rssewc09.atabook.org/)
 
 
 ## 📍
