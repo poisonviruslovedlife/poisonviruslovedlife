@@ -1,5 +1,4 @@
-<img width="731" height="583" alt="image" 
-src="https://github.com/poisonviruslovedlife/aeriwife/blob/262a41441d93ad728201d523b1f88ca4acf8f88f/577f520c5a6e456197a64744248ef582.webp" />
+<img src="https://github.com/poisonviruslovedlife/aeriwife/blob/262a41441d93ad728201d523b1f88ca4acf8f88f/577f520c5a6e456197a64744248ef582.webp" width="290">
 
 　　　　　　　　　　　　　　　　　　　　　[zyolol🍰](https://itooshii.lol/lwpnhii) 　　　　　　　　
                      
