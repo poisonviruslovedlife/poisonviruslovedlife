@@ -1,19 +1,6 @@
-　　　　　　　　　　　　　　　<img src="https://github.com/poisonviruslovedlife/aeriwife/blob/262a41441d93ad728201d523b1f88ca4acf8f88f/577f520c5a6e456197a64744248ef582.webp" width="590">
+　<img src="https://github.com/poisonviruslovedlife/aeriwife/blob/a142e6370405cfe4afb27155e25ed6fe55f56513/6430d96f-7733-443f-8538-a5e7261e538c.jpeg" width="590">
 
-　　　　　　　　　　　　　　　[zyolol🍰](https://itooshii.lol/lwpnhii) 　　　　[atabook🐇](https://ov3rssewc09.atabook.org/)　
-
-
-
-
-## 🍰 
-
-
-
-
-<img width="731" height="583" alt="image" 
-src="https://github.com/poisonviruslovedlife/aeriwife/blob/463ea8caa7087e45021fee548f45d68057c96eab/cc452775-1558-4e3b-bd8b-ccd47730062b.jpeg" />
-
-
+　　　　　　　　　　　　　　　[zyolol](https://itooshii.lol/lwpnhii) 　;　　[atabook](https://ov3rssewc09.atabook.org/)　
 
 
 <!--
