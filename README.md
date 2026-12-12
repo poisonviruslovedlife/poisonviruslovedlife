@@ -1,6 +1,6 @@
 　<img src="https://github.com/poisonviruslovedlife/aeriwife/blob/a142e6370405cfe4afb27155e25ed6fe55f56513/6430d96f-7733-443f-8538-a5e7261e538c.jpeg" width="590">
 
-　　　　　　　　　　　　　　　[zyolol](https://itooshii.lol/lwpnhii) 　;　　[atabook](https://ov3rssewc09.atabook.org/)　
+　　　　　　　　　　　　　　　　[zyolol](https://itooshii.lol/lwpnhii) 　;　　[atabook](https://ov3rssewc09.atabook.org/)　
 
 
 <!--
